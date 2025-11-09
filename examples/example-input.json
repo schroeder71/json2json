@@ -1,0 +1,38 @@
+[
+  {
+    "DATUM/ZEIT": "17.10.2025 10:35",
+    "ANLAGE": "TA",
+    "BEREICH": "14 Zentrale Einrichtungen",
+    "TEIL": "14-16 Walzöl und Kondensat",
+    "GRUND": "sonstiges",
+    "VERBESSERUNGSZIEL": "sonstiges",
+    "KOMMENTAR": "Es wurde eine Kondensatkühlung eingerichtet.\n\nDie Pumpen unter der Treppe fördern das Kondensat aus dem Kondensattank in einen Wärmetauscher im Rohrkanal neben dem Rückspülfilter. Abhängig von der Temperatur und Tankniveau wird das Kondensat in den Sumpf oder zurück in den Tank gefördert. Die Kondensatkühlung sollte auch während eines Stillstandes weiterlaufen. Übergeordnet kann weiterhin bei Bedarf das Kondensat in den Emulsionstank geleitet werden.",
+    "PROJEKTLEITER": "Thomsen, Axel, TKAZ",
+    "ANHÄNGE": "",
+    "RICHTLINIEN": ""
+  },
+  {
+    "DATUM/ZEIT": "17.10.2025 10:35",
+    "ANLAGE": "TA",
+    "BEREICH": "14 Zentrale Einrichtungen",
+    "TEIL": "14-16 Walzöl und Kondensat",
+    "GRUND": "sonstiges",
+    "VERBESSERUNGSZIEL": "sonstiges",
+    "KOMMENTAR": "Es wurde eine Kondensatkühlung eingerichtet.\n\nDie Pumpen unter der Treppe fördern das Kondensat aus dem Kondensattank in einen Wärmetauscher im Rohrkanal neben dem Rückspülfilter. Abhängig von der Temperatur und Tankniveau wird das Kondensat in den Sumpf oder zurück in den Tank gefördert. Die Kondensatkühlung sollte auch während eines Stillstandes weiterlaufen. Übergeordnet kann weiterhin bei Bedarf das Kondensat in den Emulsionstank geleitet werden.",
+    "PROJEKTLEITER": "Thomsen, Axel, TKAZ",
+    "ANHÄNGE": "",
+    "RICHTLINIEN": ""
+  },
+  {
+    "DATUM/ZEIT": "17.10.2025 10:32",
+    "ANLAGE": "TA",
+    "BEREICH": "14 Zentrale Einrichtungen",
+    "TEIL": "",
+    "GRUND": "sonstiges",
+    "VERBESSERUNGSZIEL": "Ersatz für altes Aggregat",
+    "KOMMENTAR": "An der Tandemstrasse ist ein neuer Ölabscheider installiert worden.\n\nEine neue Membranpumpe im Rohrkanal fördert aus dem Sumpf in den ÖA.\n\nDer Rückspülfilter darf nicht direkt in den ÖA fördern, das Rohr führt jetzt wieder in den Sumpf. Die Steuerung des Rückspülfilters wurde dahingehend angepasst, dass nicht mehr alle Kerzen auf einemal bei Erreichen der Druckdifferenz von 0,8bar rückgespült, sondern nur noch eine.\n\nDer ÖA entleert sich in den alten unterirdischen ÖA, der ab sofort nur noch als Rückhaltebecken, nicht mehr als ÖA anzusehen ist.\n\nDie Nutzungsmöglichkeit des Bypasses bleibt wie bisher.\n\nEine Alarmanlage wird Fehlermeldungen zur TA-Anlage anzeigen. Im ConSense wird in Kürze ein Hilfsdokument für die Instandhalter hinterlegt.",
+    "PROJEKTLEITER": "Thomsen, Axel, TKAZ",
+    "ANHÄNGE": "",
+    "RICHTLINIEN": ""
+  }
+]
