@@ -11,6 +11,7 @@ import { downloadMappingFile, uploadMappingFile } from '@/lib/fileHandlers';
 import { type Transformation } from '@/store/useStoreTree';
 import { type TreeItem } from '@/types';
 import ChainingModal from '@/components/ChainingModal';
+import PropertiesPanel from '@/components/PropertiesPanel';
 
 type JsonValue = string | number | boolean | null | JsonObject | JsonArray;
 type JsonObject = { [key: string]: JsonValue };
@@ -164,35 +165,31 @@ export default function Home() {
 
   return (
     <DndContext onDragEnd={handleDragEnd}>
-      <main className="flex flex-col h-screen p-4">
+      <main className="flex flex-col h-screen bg-gray-50">
         <TopBar
           onUpload={handleUpload}
           onDownload={handleDownload}
           onTest={handleTest}
         />
-        <div className="grid grid-cols-2 gap-4 flex-grow mt-4 min-h-0">
-          {/* Source Tree Column */}
-          <div className="col-span-1 flex flex-col min-h-0">
-            <h2 className="text-lg font-semibold mb-2 flex-shrink-0">Source JSON</h2>
-            <div className="overflow-y-auto border rounded p-2">
-              <TreeView isSource={true} data={sourceTreeData} />
-            </div>
+        <div className="flex-grow grid grid-cols-2 gap-4 p-4 overflow-auto">
+          <div className="border rounded-lg p-4 bg-white shadow">
+            <h2 className="text-lg font-bold mb-2 text-gray-700">Source JSON</h2>
+            <TreeView data={sourceTreeData} isSource={true} />
           </div>
-
-          {/* Target Tree Column */}
-          <div className="col-span-1 flex flex-col min-h-0">
-            <h2 className="text-lg font-semibold mb-2 flex-shrink-0">Target Schema</h2>
-            <div className="overflow-y-auto border rounded p-2">
-              <TreeView isSource={false} data={targetTreeData} />
-            </div>
+          <div className="border rounded-lg p-4 bg-white shadow">
+            <h2 className="text-lg font-bold mb-2 text-gray-700">Target Schema</h2>
+            <TreeView data={targetTreeData} isSource={false} />
           </div>
         </div>
-        <Modal isOpen={isModalOpen} onClose={() => setIsModalOpen(false)}>
-            <h2 className="text-lg font-semibold">Test Result</h2>
-            <pre className="bg-gray-100 p-2 rounded mt-2">
+        <PropertiesPanel />
+        {isModalOpen && (
+          <Modal isOpen={isModalOpen} onClose={() => setIsModalOpen(false)}>
+            <h2 className="text-xl font-bold mb-4">Transformation Result</h2>
+            <pre className="bg-gray-100 p-4 rounded overflow-auto">
               {JSON.stringify(testResult, null, 2)}
             </pre>
-        </Modal>
+          </Modal>
+        )}
         <ChainingModal
           isOpen={chainingModalOpen}
           onClose={() => setChainingModalOpen(false)}
